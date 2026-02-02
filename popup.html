@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>SelectiveHistory</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+  <div class="header">
+    <span class="title">SelectiveHistory</span>
+    <span class="sub">Automatically delete browsing history for selected domains</span>
+  </div>
+
+  <div class="container">
+    <div class="input-row">
+      <input id="domainInput" type="text" placeholder="target.domain">
+      <button id="addBtn">ADD</button>
+    </div>
+
+  <div class="input-row">
+    <input type="file" id="importFile" accept=".txt" style="display:none;">
+    <button id="importBtn">IMPORT LIST</button>
+    <button id="importInfoBtn" title="Click for format info">i</button>
+  </div>
+
+
+    <ul id="domainList"></ul>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

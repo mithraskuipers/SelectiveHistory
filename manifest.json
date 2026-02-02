@@ -1,0 +1,20 @@
+{
+  "name": "SelectiveHistory",
+  "description": "Extension that automatically deletes browsing history for selected domains.",
+  "version": "4.0",
+  "manifest_version": 3,
+  "permissions": [
+    "history",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "128": "icons/icon128.png"
+  }
+}
